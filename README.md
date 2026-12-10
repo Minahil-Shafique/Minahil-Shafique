@@ -25,8 +25,7 @@ I build automations and web apps. I currently work as a Technical & Operations S
 ---
 
 ### GitHub Stats  
-![GitHub Streak](https://streak-stats.demolab.com?user=Minahil-Shafique&theme=radical&hide_border=true)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Minahil-Shafique&layout=compact&theme=radical&hide_border=true)  
+![GitHub Streak](https://streak-stats.demolab.com?user=Minahil-Shafique&theme=radical&hide_border=true)
 
 ---
 
